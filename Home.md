@@ -26,7 +26,7 @@ An Enterprise People Bot
 - [ ] Release it
 - [ ] Make fixes from their feedback (the public)
 
-### Next
+### Upcoming
 
 - [ ] Improve the People API
 
