@@ -44,7 +44,7 @@ An Enterprise People Bot
 - [ ] [11. Who is free next Friday?](https://github.com/SSWConsulting/SSW.SophieBot/issues/19)
 - [x] [12. Who is on client work next Friday?](https://github.com/SSWConsulting/SSW.SophieBot/issues/21)
 - [ ] [13. Who is free next Friday in Melbourne with Angular skills?](https://github.com/SSWConsulting/SSW.SophieBot/issues/20)
-- [x] [14. Who is working for SSW Today?](https://github.com/SSWConsulting/SSW.SophieBot/issues/22)
+- [ ] [14. Who is working for SSW Today?](https://github.com/SSWConsulting/SSW.SophieBot/issues/22)
 - [ ] [15. Who is in the Sydney office right now?](https://github.com/SSWConsulting/SSW.SophieBot/issues/23)
 - [x] [16. Hey this is broken](https://github.com/SSWConsulting/SSW.SophieBot/issues/24)
 - [x] [17. Goodbye](https://github.com/SSWConsulting/SSW.SophieBot/issues/30)
