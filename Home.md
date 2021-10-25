@@ -9,7 +9,7 @@ An Enterprise People Bot
 ## Roadmap
 ### v1.0.0
 
-- [ ] Get feature complete (aka Milestone v1.0.0)
+- [x] Get feature complete (aka Milestone v1.0.0)
 - [ ] Review the feedback of last years Chewing the Fat feedback (with Adam and Piers)
 - [ ] 📈 App Insights - Measure the usage
 - [ ] Send Patrick a Test Please (inc Github repo)
@@ -30,21 +30,21 @@ An Enterprise People Bot
 
 - [ ] Improve the People API
 
-## Quieries
-- [ ] [1. Who works in Melbourne?](https://github.com/SSWConsulting/SSW.SophieBot/issues/25)
+## Queries
+- [x] [1. Who works in Melbourne?](https://github.com/SSWConsulting/SSW.SophieBot/issues/25)
 - [x] [2. Who knows Azure?](https://github.com/SSWConsulting/SSW.SophieBot/issues/14)
 - [x] [3. I need to talk to a DevOps expert in Melbourne](https://github.com/SSWConsulting/SSW.SophieBot/issues/15)
-- [x] [4. Who is Gabriel George?](https://github.com/SSWConsulting/SSW.SophieBot/issues/26)
+- [x] [4. Who is Adam Cogan?](https://github.com/SSWConsulting/SSW.SophieBot/issues/26)
 - [x] [5. What is Uly’s mobile?](https://github.com/SSWConsulting/SSW.SophieBot/issues/27)
 - [x] [6. What’s Uly’s email?](https://github.com/SSWConsulting/SSW.SophieBot/issues/28)
-- [x] [7. Is Anthony Nguyen booked or free?](https://github.com/SSWConsulting/SSW.SophieBot/issues/16)
-- [x] [8. Show me William’s skills](https://github.com/SSWConsulting/SSW.SophieBot/issues/29)
+- [x] [7. Is Adam Cogan booked or free?](https://github.com/SSWConsulting/SSW.SophieBot/issues/16)
+- [x] [8. Show me Adam’s skills](https://github.com/SSWConsulting/SSW.SophieBot/issues/29)
 - [x] [9. Who is working on SugarLearning?](https://github.com/SSWConsulting/SSW.SophieBot/issues/17)
 - [x] [10. Who is on client work?](https://github.com/SSWConsulting/SSW.SophieBot/issues/18)
-- [ ] [11. Who is free next Friday?](https://github.com/SSWConsulting/SSW.SophieBot/issues/19)
+- [x] [11. Who is free next Friday?](https://github.com/SSWConsulting/SSW.SophieBot/issues/19)
 - [x] [12. Who is on client work next Friday?](https://github.com/SSWConsulting/SSW.SophieBot/issues/21)
-- [ ] [13. Who is free next Friday in Melbourne with Angular skills?](https://github.com/SSWConsulting/SSW.SophieBot/issues/20)
-- [ ] [14. Who is in the Sydney office right now?](https://github.com/SSWConsulting/SSW.SophieBot/issues/23)
+- [x] [13. Who is free next Friday in Melbourne with Angular skills?](https://github.com/SSWConsulting/SSW.SophieBot/issues/20)
+- [x] [14. Who is in the Sydney office right now?](https://github.com/SSWConsulting/SSW.SophieBot/issues/23)
 - [x] [15. Hey this is broken](https://github.com/SSWConsulting/SSW.SophieBot/issues/24)
 - [x] [16. Goodbye](https://github.com/SSWConsulting/SSW.SophieBot/issues/30)
 
