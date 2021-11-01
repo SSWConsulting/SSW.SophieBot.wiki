@@ -9,8 +9,8 @@ An Enterprise People Bot
 ## Roadmap
 ### v1.0.0
 
-- [x] Get feature complete (aka Milestone v1.0.0)
-- [x] Review the feedback of last years Chewing the Fat feedback (with Adam and Piers)
+- [x] Done - Get feature complete (aka Milestone v1.0.0)
+- [x] Done - Review the feedback of last years Chewing the Fat feedback (with Adam and Piers)
 - [ ] 📈 App Insights - Measure the usage
 - [ ] Send Patrick a Test Please (inc Github repo)
 - [ ] Send Piers a Test Please (inc Github repo)
