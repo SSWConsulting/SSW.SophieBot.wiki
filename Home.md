@@ -11,7 +11,7 @@ An Enterprise People Bot
 
 - [x] Done - Get feature complete (aka Milestone v1.0.0)
 - [x] Done - Review the feedback of last years Chewing the Fat feedback (with Adam and Piers)
-- [ ] 📈 App Insights - Measure the usage and add a screenshot to the sprint review and the Azure Dashboard
+- [ ] 📈 App Insights - Measure the usage and add a screenshot to the sprint review
 - [ ] Send Patrick a Test Please (inc Github repo)
 - [ ] Send Piers a Test Please (inc Github repo)
 - [ ] Send Calum a Test Please (inc Github repo)
