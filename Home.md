@@ -3,7 +3,7 @@ An Enterprise People Bot
 
 ## Table of content
 1. [Roadmap](#roadmap)
-2. [Quieries](#quieries)
+2. [Queries](#quieries)
 2. [Project Architecture](#project-architecture)
 
 ## Goal
@@ -11,7 +11,7 @@ An Enterprise People Bot
 The goal of SophieBot is to answer all questions in the CRM User entity.
 
 ![goal_user-entity](https://github.com/SSWConsulting/SSW.SophieBot/blob/main/_docs/images/goal_user-entity.png)
-**Figure: The end goal is answer any question about 'Users'**
+**Figure: The end goal is to answer any question about 'Users'**
 
 ![goal_user-entity](https://github.com/SSWConsulting/SSW.SophieBot/blob/main/_docs/images/goal_user-related.png)
 **Figure: And related info about ‘Users”**
