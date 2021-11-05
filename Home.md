@@ -14,7 +14,7 @@ The goal of SophieBot is to answer all questions in the CRM User entity.
 **Figure: The end goal is to answer any question about 'Users'**
 
 ![goal_user-entity](https://github.com/SSWConsulting/SSW.SophieBot/blob/main/_docs/images/goal_user-related.png)
-**Figure: And related info about ‘Users”**
+**Figure: And related info about 'Users'**
 
 ## Roadmap
 ### v1.0.0
