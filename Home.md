@@ -3,7 +3,7 @@ An Enterprise People Bot
 
 ## Table of content
 1. [Roadmap](#roadmap)
-2. [Queries](#quieries)
+2. [Queries](#queries)
 2. [Project Architecture](#project-architecture)
 
 ## Goal
