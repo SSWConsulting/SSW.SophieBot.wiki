@@ -25,8 +25,8 @@ The goal of SophieBot is to answer all questions in the CRM User entity.
 - [x] Done - 📈 App Insights - Measure the usage and add a screenshot to the sprint review
 - [x] Done - Send Patrick a Test Please (inc Github repo)
 - [x] Done - Send Piers a Test Please (inc Github repo)
-- [ ] Send Calum a Test Please (inc Github repo)
-- [ ] Send Uly a Test Please (inc Github repo)
+- [x] Done - Send Calum a Test Please (inc Github repo)
+- [x] Done - Send Uly a Test Please (inc Github repo)
 - [ ] Send Adam a Test Please (inc Github repo)
 - [ ] 📈 App Insights - Measure the usage
 - [ ] Make a SSW TV video v1
