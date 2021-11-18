@@ -23,13 +23,13 @@ The goal of SophieBot is to answer all questions in the CRM User entity.
 - [x] Done - Get feature complete (aka Milestone v1.0.0)
 - [x] Done - Review the feedback of last years Chewing the Fat feedback (with Adam and Piers)
 - [x] Done - 📈 App Insights - Measure the usage and add a screenshot to the sprint review
-- [ ] Done - Send Patrick a Test Please (inc Github repo)
+- [x] Done - Send Patrick a Test Please (inc Github repo)
 - [x] Done - Send Piers a Test Please (inc Github repo)
 - [x] Done - Send Calum a Test Please (inc Github repo)
 - [x] Done - Send Uly a Test Please (inc Github repo)
-- [ ] Send Adam a Test Please (inc Github repo)
-- [ ] 📈 App Insights - Measure the usage
-- [ ] Make a SSW TV video v1
+- [x] Done - Send Adam a Test Please (inc Github repo)
+- [x] Done - 📈 App Insights - Measure the usage
+- [x] Done - Make a SSW TV video v1
 - [ ] Launch it - Chewing the Fat (to 50 people)
 - [ ] 📈 App Insights - Measure the usage
 - [ ] Make fixes from their feedback (SSW users)
