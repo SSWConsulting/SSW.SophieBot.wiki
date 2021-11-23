@@ -30,7 +30,7 @@ The goal of SophieBot is to answer all questions in the CRM User entity.
 - [x] Done - Send Adam a Test Please (inc Github repo)
 - [x] Done - 📈 App Insights - Measure the usage
 - [x] Done - Make a SSW TV video v1
-- [ ] Launch it - Chewing the Fat (to 50 people)
+- [x] Done - Launch it - Chewing the Fat (to 50 people)
 - [ ] 📈 App Insights - Measure the usage
 - [ ] Make fixes from their feedback (SSW users)
 - [ ] Make an SSW TV video v2
