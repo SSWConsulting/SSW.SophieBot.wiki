@@ -39,7 +39,7 @@ The goal of SophieBot is to answer all questions in the CRM User entity.
 
 ### Upcoming
 
-- [ ] Improve the People API
+- [ ] Migrate People API
 
 ## Queries
 - [x] [1. Who works in Melbourne?](https://github.com/SSWConsulting/SSW.SophieBot/issues/25)
