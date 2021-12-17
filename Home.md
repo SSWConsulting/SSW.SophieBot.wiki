@@ -63,7 +63,9 @@ The goal of SophieBot is to answer all questions in the CRM User entity.
 - [x] [13. Who is free next Friday in Melbourne with Angular skills?](https://github.com/SSWConsulting/SSW.SophieBot/issues/20)
 - [x] [14. Who is in the Sydney office right now?](https://github.com/SSWConsulting/SSW.SophieBot/issues/23)
 - [x] [15. Hey this is broken](https://github.com/SSWConsulting/SSW.SophieBot/issues/24)
-- [x] [16. Goodbye](https://github.com/SSWConsulting/SSW.SophieBot/issues/30)
+- [x] [16. Show calendar for Brendan](https://github.com/SSWConsulting/SSW.SophieBot/issues/224)
+- [x] [17. When is Calum free](https://github.com/SSWConsulting/SSW.SophieBot/issues/204)
+- [x] [18. Goodbye](https://github.com/SSWConsulting/SSW.SophieBot/issues/30)
 
 ## Project Architecture
 ![architecture](https://github.com/SSWConsulting/SSW.SophieBot/blob/main/_docs/images/architecture.png)
