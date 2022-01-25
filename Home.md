@@ -71,4 +71,6 @@ The goal of SophieBot is to answer all questions in the CRM User entity.
 ![architecture](https://github.com/SSWConsulting/SSW.SophieBot/blob/main/_docs/images/architecture.png)
 
 ## Resource
-- SophieBot icons are stored at [SSW SharePoint](https://sswcom.sharepoint.com/:f:/s/SSWDESIGN/EjT6RQ2LfbtGn9UJOs3GNL0BYZGU6yMcXZjxFCIH3QNBYg?e=A37VJl)
+SophieBot icons are stored at 
+- [SSW Logo](https://www.ssw.com.au/ssw/Logo/SophieBot/)
+- (private) [SSW SharePoint](https://sswcom.sharepoint.com/:f:/s/SSWDESIGN/EjT6RQ2LfbtGn9UJOs3GNL0BYZGU6yMcXZjxFCIH3QNBYg?e=A37VJl)
