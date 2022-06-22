@@ -28,7 +28,9 @@ Then click the Add Url button first and put in SSW Email rules URL: https://www.
 ### Complex intergration
 In order to boost user experience, some of the web pages from progressive web appilcation is not easy to be parsed by the SophieBot QnA maker. In this scenario, we need to transfer the web page to a machine readable page or a CSV. In this tutorial we will transfer the SSW intranet to a machine readable page using Power Automate flow.
 
-1. Create Power Automate and set up a HTTP trigger for 
+1. Create Power Automate and set up a HTTP trigger
+
+A HTTP trigger in Power Automate flow is similar to a HTTP endpoint, in this case, we are using the HTTP trigger to serve an page that can transfer from sharepint page to a simple machine-readable page.
 
 Go to [Power Automate](https://australia.flow.microsoft.com/manage/environments/Default-ac2f7c34-b935-48e9-abdc-11e5d4fcb2b0/flows) and click the button 'My flows' to navigate the Power Automate Flow portal.
 
@@ -42,3 +44,17 @@ In the 'Build an instant cloud flow' pop up window, find the trigger 'When an HT
 ![image](https://user-images.githubusercontent.com/48227836/174951667-e0b853f1-32f4-4cba-a114-bf365b65d986.png)
 
 ***Figure: Create new Power Automate flow-2***
+
+2. Set up the flow
+
+After the trigger is setup and the flow is created, you will be redirected to a new page where you can set up your page. Click the '+New step' button. Search 'send' in the search box and click 'Send an HTTP reuqest to SharePoint'.
+
+![image](https://user-images.githubusercontent.com/48227836/174954914-dc4ded02-3cfb-4f29-8bc3-8711225333b3.png)
+
+***Figure: Create a send HTTP request Operation - 1***
+
+The field 'Site Address' is your target SharePoint page while the field 'Uri' is actually the query(I know it is confusing!) Fill in the 2 fileds according to your need, you can refer to [SharePoint API dcumentation](https://docs.microsoft.com/en-us/sharepoint/dev/sp-add-ins/get-to-know-the-sharepoint-rest-service?tabs=http#bk_learnmore) if needed.
+
+![image](https://user-images.githubusercontent.com/48227836/174958608-e1d0b5b4-5877-4c78-b63e-a40b8abb15e9.png)
+
+***Figure: Create a send HTTP request Operation - 2***
