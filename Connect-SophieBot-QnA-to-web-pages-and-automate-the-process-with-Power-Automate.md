@@ -58,3 +58,5 @@ The field 'Site Address' is your target SharePoint page while the field 'Uri' is
 ![image](https://user-images.githubusercontent.com/48227836/174958608-e1d0b5b4-5877-4c78-b63e-a40b8abb15e9.png)
 
 ***Figure: Create a send HTTP request Operation - 2***
+
+Now we have the SharePoint content, the next step is to parse the content into Object. In SharePoint we use Parse Json action to transfer JSON response to Object. For more information, please read [How to use Parse JSON action in Power Automate](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/how-to-use-parse-json-action-in-power-automate/ba-p/2121861). To add a Parse Json action, click the button '+ New step'.
