@@ -6,7 +6,7 @@ SophieBot is able to transfer your web page into question and answer(QnA), so pe
 
 ### Simple intergration
 
-Some of the web pages are very AI-friendly, which means you can easily intergrate your page to SophieBot by simply proving an URL, in this instruction, we will take [SSW email rules](https://www.ssw.com.au/rules/rules-to-better-email) as an example.
+Some of the web pages are very AI-friendly, which means you can easily intergrate your page to SophieBot by simply providing an URL, in this instruction, we will take [SSW email rules](https://www.ssw.com.au/rules/rules-to-better-email) as an example.
 
 1. Go to SophieBot QnA maker
 
@@ -26,4 +26,19 @@ Then click the Add Url button first and put in SSW Email rules URL: https://www.
 3. Test SophieBot QnA with your questions!
 
 ### Complex intergration
+In order to boost user experience, some of the web pages from progressive web appilcation is not easy to be parsed by the SophieBot QnA maker. In this scenario, we need to transfer the web page to a machine readable page or a CSV. In this tutorial we will transfer the SSW intranet to a machine readable page using Power Automate flow.
 
+1. Create Power Automate and set up a HTTP trigger for 
+
+Go to [Power Automate](https://australia.flow.microsoft.com/manage/environments/Default-ac2f7c34-b935-48e9-abdc-11e5d4fcb2b0/flows) and click the button 'My flows' to navigate the Power Automate Flow portal.
+
+Click the 'New Flow' button on the top and then click the 'Instant cloud flow button' on the pop up to create a Power Automate Flow instance.
+
+![image](https://user-images.githubusercontent.com/48227836/174949914-6a659e3b-9de9-4473-bf14-84e1fa52db15.png)
+***Figure: Create new Power Automate flow-1***
+
+In the 'Build an instant cloud flow' pop up window, find the trigger 'When an HTTP request is recueved' and then click create.
+
+![image](https://user-images.githubusercontent.com/48227836/174951667-e0b853f1-32f4-4cba-a114-bf365b65d986.png)
+
+***Figure: Create new Power Automate flow-2***
