@@ -1,10 +1,10 @@
-## How to intergrate SophieBot to existing WebPage
+# How to intergrate SophieBot to existing WebPage
 
 SophieBot is able to transfer your web page into question and answer(QnA), so people do not need to go to multiple page for answers. Note this is just for concept illustration rather than production.
 
 **Don't manually sync web page to SophieBot!**
 
-### Simple intergration
+## Simple intergration
 
 Some of the web pages are very AI-friendly, which means you can easily intergrate your page to SophieBot by simply providing an URL, in this instruction, we will take [SSW email rules](https://www.ssw.com.au/rules/rules-to-better-email) as an example.
 
@@ -25,7 +25,7 @@ Then click the Add Url button first and put in SSW Email rules URL: https://www.
 
 3. Test SophieBot QnA with your questions!
 
-### Complex intergration
+## Complex intergration
 In order to boost user experience, some of the web pages from progressive web appilcation is not easy to be parsed by the SophieBot QnA maker. In this scenario, we need to transfer the web page to a machine readable page or a CSV. In this tutorial we will transfer the SSW intranet to a machine readable page using Power Automate flow.
 
 1. Create Power Automate and set up a HTTP trigger
@@ -75,7 +75,7 @@ Lastly, we can serve the transfered page by send back a HTTP response. Set the s
 
 3. Test the flow
 
-Now it is time to test the flow, if you click the trigger 'When a HTTP request is received', you should now be able to see URL copy and paste the URL to you browser, you will be able to see the generated web page. Now, use this URL in the [simple intergratioan](# Simple intergration), and you should be able to generate an QnA with this page.
+Now it is time to test the flow, if you click the trigger 'When a HTTP request is received', you should now be able to see URL copy and paste the URL to you browser, you will be able to see the generated web page. Now, use this URL in the [simple intergratioan](# Simple-intergration), and you should be able to generate an QnA with this page.
 
 ![image](https://user-images.githubusercontent.com/48227836/175223316-2afdc38f-8178-4f1d-821f-26597bc77aa1.png)
  *** Figure: The generated web page***
