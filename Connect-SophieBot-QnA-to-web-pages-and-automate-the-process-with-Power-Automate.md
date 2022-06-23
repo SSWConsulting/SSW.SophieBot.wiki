@@ -61,7 +61,9 @@ The field 'Site Address' is your target SharePoint page while the field 'Uri' is
 ***Figure: Create a send HTTP request Operation - 2***
 
 Now we have the SharePoint content, the next step is to parse the content into Object. In SharePoint we use Parse Json action to transfer JSON response to Object. For more information, please read [How to use Parse JSON action in Power Automate](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/how-to-use-parse-json-action-in-power-automate/ba-p/2121861). To add a Parse Json action, click the button '+ New step', then click 'Built-in' and choose 'Data Operation'.
+
 ![image](https://user-images.githubusercontent.com/48227836/175221003-e3ed3824-b702-414d-b67b-87d22e59387a.png)
+
   ***Figure: Create a Json Parse operation***
 
 CLick Parse JSON in the Actions type, the you are able to create your Parse Json Operation. Click the Content Box and choose the data Body you just recieve from HTTP request and define a shcema for that request.
