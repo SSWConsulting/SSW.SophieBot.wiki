@@ -107,7 +107,7 @@ In the trigger, fill in the Site address, Library Name and the Folder name accor
 Add a Condition Operation and set the 'Version numbers' to end with .0, make a switch Operation to only sync to QnA on certain content change, in our case it is "​Where do you want to go today?".
 
 ![image](https://user-images.githubusercontent.com/48227836/175229517-30036ccf-8864-4196-bf11-d782189db965.png)
-  *** Figure the bif picture of condition operations***
+  *** Figure: The big picture of the flow***
 
 Then we need to make a sequence HTTP call to update the QnA, you can simply dulicate what this [flow](https://australia.flow.microsoft.com/manage/environments/Default-ac2f7c34-b935-48e9-abdc-11e5d4fcb2b0/flows/shared/b1ab706a-59e1-46e9-962f-1378464c828f) has done. However in the section Refresh QnA, you need to replace the URL with the URL you get in the step one.
 
