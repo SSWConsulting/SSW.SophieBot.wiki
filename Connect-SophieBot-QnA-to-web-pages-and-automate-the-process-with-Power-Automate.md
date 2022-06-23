@@ -83,7 +83,7 @@ Now it is time to test the flow, if you click the trigger 'When a HTTP request i
 Last but not the least, use the URL as what was instructed in [simple intergration](#simple-intergration) to test the outcome.
 
 ![image](https://user-images.githubusercontent.com/48227836/175223316-2afdc38f-8178-4f1d-821f-26597bc77aa1.png)
- *** Figure: The generated web page***
+ ***Figure: The generated web page***
 
 
 # Automatically update the QnA when changing the content in Share Point.
@@ -104,7 +104,8 @@ In the Power Automate portal, click '+ Create' -> 'Automated cloud flow' -> chos
 In the trigger, fill in the Site address, Library Name and the Folder name according to the page you want to listen to.
 
 ![image](https://user-images.githubusercontent.com/48227836/175227552-4f81e805-5a0f-499c-9043-aea9a0fcabce.png)
-  ***Figure: Set up address and name***
+  
+***Figure: Set up address and name***
 
 3. Configure the condition
 
@@ -119,7 +120,7 @@ Then we need to make a sequence HTTP call to update the QnA, you can simply duli
 
   ***Figure: Replace URL***
 
-***Note: if you don't have access to the flow, contact the SophieBot scrum master***
+**Note: if you don't have access to the flow, contact the SophieBot scrum master**
 
 Now you can automatically sync Share Point to SophieBot!!!
 
