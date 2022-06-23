@@ -40,7 +40,7 @@ Click the 'New Flow' button on the top and then click the 'Instant cloud flow bu
 ***Figure: Create new Power Automate flow-1***
 
 In the 'Build an instant cloud flow' pop up window, find the trigger 'When an HTTP request is recueved' and then click create.
-
+ 
 ![image](https://user-images.githubusercontent.com/48227836/174951667-e0b853f1-32f4-4cba-a114-bf365b65d986.png)
 
 ***Figure: Create new Power Automate flow-2***
@@ -61,10 +61,17 @@ The field 'Site Address' is your target SharePoint page while the field 'Uri' is
 
 Now we have the SharePoint content, the next step is to parse the content into Object. In SharePoint we use Parse Json action to transfer JSON response to Object. For more information, please read [How to use Parse JSON action in Power Automate](https://techcommunity.microsoft.com/t5/microsoft-365-pnp-blog/how-to-use-parse-json-action-in-power-automate/ba-p/2121861). To add a Parse Json action, click the button '+ New step', then click 'Built-in' and choose 'Data Operation'.
 ![image](https://user-images.githubusercontent.com/48227836/175221003-e3ed3824-b702-414d-b67b-87d22e59387a.png)
-***Figure: Create a Json Parse operation***
+  ***Figure: Create a Json Parse operation***
 
 CLick Parse JSON in the Actions type, the you are able to create your Parse Json Operation. Click the Content Box and choose the data Body you just recieve from HTTP request and define a shcema for that request.
 
 ![image](https://user-images.githubusercontent.com/48227836/175221704-d70d3eb8-5291-4270-8e98-f3e415fa32d5.png)
   ***Figure: Configure a Json Parse operation***
 
+Lastly, we can serve the transfered page by send back a HTTP response. Set the satus code to 200 and the Content-Type as 'text/html; charset=utf-8', then in the 'body' form, choose the 'CanvasContent1' which was just parsed from the 'Parse JSON' operation. Click Save to save the flow you just created
+![image](https://user-images.githubusercontent.com/48227836/175222559-618293c4-159c-4c68-a095-d563b838eaec.png)
+  ***Figure: Configure a response***
+3. Test the flow
+Now it is time to test the flow, if you click the trigger 'When a HTTP request is received', you should now be able to see URL copy and paste the URL to you browser, you will be able to see the generated web page. Now, use this URL in the [simple intergratioan](Simple intergration), and you should be able to generate an QnA with this page.
+![image](https://user-images.githubusercontent.com/48227836/175223316-2afdc38f-8178-4f1d-821f-26597bc77aa1.png)
+ *** Figure: The generated web page***
