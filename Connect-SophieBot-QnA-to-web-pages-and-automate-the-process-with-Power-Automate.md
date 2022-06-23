@@ -75,7 +75,7 @@ Lastly, we can serve the transfered page by send back a HTTP response. Set the s
 
 3. Test the flow
 
-Now it is time to test the flow, if you click the trigger 'When a HTTP request is received', you should now be able to see URL copy and paste the URL to you browser, you will be able to see the generated web page. Now, use this URL in the [simple intergratioan](#Simple intergration), and you should be able to generate an QnA with this page.
+Now it is time to test the flow, if you click the trigger 'When a HTTP request is received', you should now be able to see URL copy and paste the URL to you browser, you will be able to see the generated web page. Now, use this URL in the [simple intergratioan](# Simple intergration), and you should be able to generate an QnA with this page.
 
 ![image](https://user-images.githubusercontent.com/48227836/175223316-2afdc38f-8178-4f1d-821f-26597bc77aa1.png)
  *** Figure: The generated web page***
