@@ -115,7 +115,7 @@ Then we need to make a sequence HTTP call to update the QnA, you can simply duli
 
  ***Figure: Replace URL***
 
-***Note: if you don't have access to the flow, contact to the scrum master of SophieBot team***
+***Note: if you don't have access to the flow, contact the SophieBot scrum master***
 
 Now you can automatically sync Share Point to SophieBot!!!
 
