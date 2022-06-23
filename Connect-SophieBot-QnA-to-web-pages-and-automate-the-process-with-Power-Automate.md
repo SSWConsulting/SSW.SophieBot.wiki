@@ -116,6 +116,7 @@ Add a Condition Operation and set the 'Version numbers' to end with .0, make a s
 Then we need to make a sequence HTTP call to update the QnA, you can simply dulicate what this [flow](https://australia.flow.microsoft.com/manage/environments/Default-ac2f7c34-b935-48e9-abdc-11e5d4fcb2b0/flows/shared/b1ab706a-59e1-46e9-962f-1378464c828f) has done. However in the section Refresh QnA, you need to replace the URL with the URL you get in the step one.
 
 ![image](https://user-images.githubusercontent.com/48227836/175231145-21fe0c71-9023-490f-b07e-ee2dde66fdb0.png)
+
   ***Figure: Replace URL***
 
 ***Note: if you don't have access to the flow, contact the SophieBot scrum master***
