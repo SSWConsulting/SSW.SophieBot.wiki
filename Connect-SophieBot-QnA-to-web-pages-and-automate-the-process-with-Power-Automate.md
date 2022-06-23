@@ -15,6 +15,7 @@ Find the product champion of SophieBot and ask for access to QnA maker.
 2. Set up QnA maker for the web page you want to intergrate
 
 After you have access to QnA maker you can now add a web page to SophieBot. First Clike the setting button inside the green area.
+
 ![image](https://user-images.githubusercontent.com/48227836/174930660-abdfd279-3c6e-4cf9-a250-c061fc9dbc53.png)
 **Figure: Navigate to setting page**
 
@@ -75,7 +76,46 @@ Lastly, we can serve the transfered page by send back a HTTP response. Set the s
 
 3. Test the flow
 
-Now it is time to test the flow, if you click the trigger 'When a HTTP request is received', you should now be able to see URL copy and paste the URL to you browser, you will be able to see the generated web page. Now, use this URL in the [simple intergratioan](# simple-intergration), and you should be able to generate an QnA with this page.
+Now it is time to test the flow, if you click the trigger 'When a HTTP request is received', you should now be able to see URL copy and paste the URL to you browser, you will be able to see the generated web page. Now, use this URL in the [simple intergration](#simple-intergration), and you should be able to generate an QnA with this page.
 
 ![image](https://user-images.githubusercontent.com/48227836/175223316-2afdc38f-8178-4f1d-821f-26597bc77aa1.png)
  *** Figure: The generated web page***
+
+
+# Automatically update the QnA when changing the content in Share Point.
+
+We know how to sync webpage to QnA maker now, but what should we do if the content in Share Point has chaged? Apparantly, it is not a good idea to update the QnA manually every time the Share Point changes. In order to automate the process, we need to create a Power Automate Flow.
+
+1. Define the intergration type 
+
+Check if your page is machine readable.If it is readable, use the page URL, otherwise use the [complex intergration](#complex-intergration) to generate a machine readable page, and use the generated URL.
+
+2. Create a Power Automate flow 
+
+In the Power Automate portal, click '+ Create' -> 'Automated cloud flow' -> chosse 'When a file is created or modified (properties only)' and then click 'create' to create the flow.
+
+![image](https://user-images.githubusercontent.com/48227836/175226887-dfd9677b-9ede-453d-8dc3-a9c0fcad7864.png)
+  ***Figure: Create a flow that is triggered by Power Point change***
+
+In the trigger, fill in the Site address, Library Name and the Folder name according to the page you want to listen to.
+
+![image](https://user-images.githubusercontent.com/48227836/175227552-4f81e805-5a0f-499c-9043-aea9a0fcabce.png)
+  ***Figure: Set up address and name***
+
+3. Configure the condition
+
+Add a Condition Operation and set the 'Version numbers' to end with .0, make a switch Operation to only sync to QnA on certain content change, in our case it is "​Where do you want to go today?".
+
+![image](https://user-images.githubusercontent.com/48227836/175229517-30036ccf-8864-4196-bf11-d782189db965.png)
+  *** Figure the bif picture of condition operations***
+
+Then we need to make a sequence HTTP call to update the QnA, you can simply dulicate what this [flow](https://australia.flow.microsoft.com/manage/environments/Default-ac2f7c34-b935-48e9-abdc-11e5d4fcb2b0/flows/shared/b1ab706a-59e1-46e9-962f-1378464c828f) has done. However in the section Refresh QnA, you need to replace the URL with the URL you get in the step one.
+
+![image](https://user-images.githubusercontent.com/48227836/175231145-21fe0c71-9023-490f-b07e-ee2dde66fdb0.png)
+
+ ***Figure: Replace URL***
+
+***Note: if you don't have access to the flow, contact to the scrum master of SophieBot team***
+
+Now you can automatically sync Share Point to SophieBot!!!
+
