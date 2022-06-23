@@ -66,6 +66,5 @@ Now we have the SharePoint content, the next step is to parse the content into O
 CLick Parse JSON in the Actions type, the you are able to create your Parse Json Operation. Click the Content Box and choose the data Body you just recieve from HTTP request and define a shcema for that request.
 
 ![image](https://user-images.githubusercontent.com/48227836/175221704-d70d3eb8-5291-4270-8e98-f3e415fa32d5.png)
-
-***Figure: Configure a Json Parse operation***
+  ***Figure: Configure a Json Parse operation***
 
