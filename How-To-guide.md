@@ -1,0 +1,33 @@
+## How to connect to d365 using PostMan
+
+Many of my collegues include myself are strugling retrieving data from d365. As a result, I create a Postman collection to make this process easier.
+
+### Add space to post man
+Follow the flow chart to import from the postman Json link: https://www.getpostman.com/collections/7ddaa3c280323021d0a2
+
+
+```mermaid
+flowchart LR;
+    A[Click Import button]-->B[Click link]-->C[Enter Json link]-->D[Click continue]-->E[Choose the collection and put it into your Postman];
+```
+***Figure: FlowChart for importing collection***
+
+![image](https://user-images.githubusercontent.com/48227836/176347716-aa8fce0d-a8c4-4ff4-8d04-18118598627a.png)
+***Figure: ScreenShot for importing collection***
+
+### Get token using OAuth 2.0
+Once you have imported the space from Json URL, follow the below steps:
+1. Click the request 'GetSkill'
+2. Click Authoriztion
+3. scroll down to the bottom and click button 'Get New Access Token'
+![image](https://user-images.githubusercontent.com/48227836/176348533-f7bde466-47d6-4785-bc2a-ce0447cf58cf.png)
+***Figure: Get OAuth Token***
+4. Input your credentials in the redirect web page
+5. Click 'Use Token' button
+
+![image](https://user-images.githubusercontent.com/48227836/176348814-6141e461-adfa-4bad-8563-59d784f0fa62.png)
+
+***Figure: Use OAuth Token***
+
+Now you are ready to go, try to make HTTP request with the Token!
+
