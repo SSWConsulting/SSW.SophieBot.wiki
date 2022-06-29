@@ -3,7 +3,7 @@
 Many of my collegues include myself are strugling retrieving data from d365. As a result, I create a Postman collection to make this process easier.
 
 ### Add space to post man
-Follow the flow chart to import from the postman Json link: https://www.getpostman.com/collections/7ddaa3c280323021d0a2
+Follow the flow chart to import from the postman Json link.
 
 **Note : the flow chart might be broken, it is GitHub problem, and they promise that they will fix it ASAP, please delete this note once the issue has been fixed**
 
@@ -16,6 +16,8 @@ flowchart LR;
 
 ![image](https://user-images.githubusercontent.com/48227836/176347716-aa8fce0d-a8c4-4ff4-8d04-18118598627a.png)
 ***Figure: ScreenShot for importing collection***
+
+The Json link is: https://www.getpostman.com/collections/7ddaa3c280323021d0a2
 
 ### Get token using OAuth 2.0
 Once you have imported the space from Json URL, follow the below steps:
