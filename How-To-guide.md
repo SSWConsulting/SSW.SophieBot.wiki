@@ -5,6 +5,8 @@ Many of my collegues include myself are strugling retrieving data from d365. As 
 ### Add space to post man
 Follow the flow chart to import from the postman Json link: https://www.getpostman.com/collections/7ddaa3c280323021d0a2
 
+**Note : the flow chart might be broken, it is GitHub problem, and they promise that they will fix it ASAP, please delete this note once the issue has been fixed**
+
 
 ```mermaid
 flowchart LR;
