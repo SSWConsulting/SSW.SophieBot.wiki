@@ -24,10 +24,12 @@ Once you have imported the space from Json URL, follow the below steps:
 1. Click the request 'GetSkill'
 2. Click Authoriztion
 3. scroll down to the bottom and click button 'Get New Access Token'
+4. Scroll down to find drop box 'Grant Type' and choose 'Implicit'
+5. Input '{{callback}}' into the box 'Callback URL'
 ![image](https://user-images.githubusercontent.com/48227836/176348533-f7bde466-47d6-4785-bc2a-ce0447cf58cf.png)
 ***Figure: Get OAuth Token***
-4. Input your credentials in the redirect web page
-5. Click 'Use Token' button
+6. Input your credentials in the redirect web page
+7. Click 'Use Token' button
 
 ![image](https://user-images.githubusercontent.com/48227836/176348814-6141e461-adfa-4bad-8563-59d784f0fa62.png)
 
