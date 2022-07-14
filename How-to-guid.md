@@ -1,0 +1,1 @@
+The how to guide for customizing SophieBot
