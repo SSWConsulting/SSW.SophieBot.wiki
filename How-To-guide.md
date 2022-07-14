@@ -37,3 +37,22 @@ Once you have imported the space from Json URL, follow the below steps:
 
 Now you are ready to go, try to make HTTP request with the Token!
 
+## How to sync to LUIS during runtime
+
+There are always new people join our team, so we need a way to sync the newly added data to LUIS without re-deploy the LUIS application. In this how-to tutorial, We will show you how to sync data to LUIS.
+
+### Infrustracture Diagram
+We are using [pub/sub](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern) pattern to sync data from d365 to LUIS. The infrustracture diagram is shown blow.
+
+### Azure Function
+Azure function is triggered whenever a sync message is sent to the service bus.After recieving messages from service but, we are using [LUIS C# SDK](https://docs.microsoft.com/en-us/azure/cognitive-services/luis/client-libraries-rest-api?view=azure-bot-service-4.0&tabs=linux&pivots=programming-language-csharp) to sync data to LUIS.
+For more infomation, you can refer to [Azure function and DI Code example](https://github.com/SSWConsulting/SSW.SophieBot/tree/main/services/src/SSW.SophieBot.LUIS.Sync).
+
+### Azure service bus
+Azure service bus is the message broker of the sync service. You can refer the [official documentation](https://docs.microsoft.com/en-us/azure/service-bus-messaging) to set it up. Once you set it up, you need to modify the appsetting.json file to connect Azure function to the  Service Bus.
+
+### Power Automate Flow
+Power Automate flow is triggered daily to sync the employee data and send the updated employee data to the Azure Service bus.
+
+
+
