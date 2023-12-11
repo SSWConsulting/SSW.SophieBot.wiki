@@ -36,14 +36,14 @@ The goal of SophieBot is to answer all questions in the CRM User entity.
 - [ ] (Canceled) ~Add multitenancy into the existing People API, including configurations and Table Storage schema~
 - [ ] (Canceled) ~Create public API docs for People API query endpoints. e.g. Using Swagger~
 - [ ] (Canceled) ~Create advertising web portal, providing tenant registration using People API~
-- [ ] Usability testing from zero to “who is in the Sydney office”
+- [x] Usability testing from zero to “who is in the Sydney office”
 - [ ] Make an SSW TV video v2
-- [ ] Release it
-- [ ] Make fixes from their feedback (the public)
+- [x] Release it
+- [x] Make fixes from their feedback (the public)
 
 ### Upcoming
 
-- [ ] Migrate People API to .NET 6
+- [x] Migrate People API to .NET 8
 - [ ] Migrate Table Storage to Cosmos DB
 - [ ] Migrate Rest API to GraphQL
 
