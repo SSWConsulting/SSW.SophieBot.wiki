@@ -11,7 +11,7 @@ SophieBot is getting the data from CRM. Go to [CRM](https://ssw.crm6.dynamics.co
 **Figure: "Device Name" is empty in CRM**
 
 
-### 2. Why does the time in the "Last Seen" field use the s/m/h format?
+### 2. Why does the time in the "Last Seen" field use the s/m/h/d format?
 
 It's following the convention of [Facebook Messenger](https://www.messenger.com/).
 
