@@ -1,4 +1,4 @@
-## Q: Why is SophieBot not responding and showing an error? 
+## Q1: Why is SophieBot not responding and showing an error? 
 
 This issue occurs when the underlying QnA Maker App Service becomes unhealthy. It is a known intermittent problem that can occur for several months at a time. The only reliable solution is to restart the QnA App Service.
 
@@ -17,7 +17,7 @@ This issue occurs when the underlying QnA Maker App Service becomes unhealthy. I
 
 **Figure: Error**
 
-## Q: Missing 'View Prompts' Button in SophieBot? 
+## Q2: Missing 'View Prompts' Button in SophieBot? 
 
 Since Microsoft Copilot Studio has its own independent Suggested prompts section, we need to use it to configure prompts.
 
