@@ -16,3 +16,17 @@ This issue occurs when the underlying QnA Maker App Service becomes unhealthy. I
 <img width="1013" height="199" alt="Microsoft Teams (work or school) 2025-08-18 11 05 12" src="https://github.com/user-attachments/assets/f3f987dd-43a7-4afa-bd88-9d7848d159fb" />
 
 **Figure: Error**
+
+## Q: Missing 'View Prompts' Button in SophieBot? 
+
+Since Microsoft Copilot Studio has its own independent Suggested prompts section, we need to use it to configure prompts.
+
+### Solution - Restart the QnA service
+
+1. Go to the [Overview page](https://copilotstudio.microsoft.com/environments/Default-ac2f7c34-b935-48e9-abdc-11e5d4fcb2b0/bots/4bf14137-535f-ef11-bfe4-00224893af22/overview) for your agent in Microsoft Copilot Studio.
+2. Select the **Edit** icon <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/5dd423fb-1c0e-4e87-98ce-7829ccb09078" /> at the top of the Suggested prompts section.
+3. Revise or add titles and prompts, as desired, and select **Save** when you're done.
+4. Publish your agent.
+
+### References
+- https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-starter-prompts
